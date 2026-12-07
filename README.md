@@ -1,2 +1,8 @@
-# signal-foundry-144
-Ryan Vo | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+# signal-foundry-144 — Ryan Vo
+
+Current version: `1.0.0`.
+
+> Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
+
+
+Maintainer: Ryan Vo <ryandtvo@gmail.com>
