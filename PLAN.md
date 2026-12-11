@@ -15,3 +15,7 @@ Status: in_progress
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
 
+Implementation: `Added test script for CLI AI type validation (test-cli-validation.js)`
+
+Tests: `test-cli-validation.js - validates all 21 AI types, invalid type rejection, and case insensitivity`
+
